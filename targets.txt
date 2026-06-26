@@ -6,4 +6,3 @@ grandpairing-api        | https://grandpairing-api.vercel.app
 yamis                   | https://yamis.vercel.app
 cotrackpro-moral-injury | https://morality.cotrackpro.com
 galati                  | https://galati-smoky.vercel.app
-zz-alert-test           | https://no-such-host-uptime-test.invalid
