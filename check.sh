@@ -16,8 +16,10 @@ while IFS='|' read -r NAME URL; do
 
   ok=0; code=000
   for _ in 1 2; do
-    code=$(curl -s -o /dev/null -w '%{http_code}' -m 20 -L "$URL" || echo 000)
-    if [ "$code" != "000" ] && [ "$code" -lt 500 ]; then ok=1; break; fi
+    code=$(curl -s -o /dev/null -w '%{http_code}' -m 20 -L "$URL")
+    [ -z "$code" ] && code=000
+    # up = any real HTTP response below 500; 000 (no connection) and 5xx = down
+    if [ "$code" -ge 100 ] && [ "$code" -lt 500 ]; then ok=1; break; fi
     sleep 5
   done
 
