@@ -1,0 +1,8 @@
+# Apps to monitor.  Format:  name | url   (one per line, '#' lines ignored)
+# Edit this list anytime and push — no other changes needed.
+cotrackpro              | https://cotrackpro.com
+lois247                 | https://lois247.com
+grandpairing-api        | https://grandpairing-api.vercel.app
+yamis                   | https://yamis.vercel.app
+cotrackpro-moral-injury | https://morality.cotrackpro.com
+galati                  | https://galati-smoky.vercel.app
